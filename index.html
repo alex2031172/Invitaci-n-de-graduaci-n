@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#35155D" />
+  <meta name="description" content="Una invitación personal para celebrar una graduación." />
+  <title>¡Me gradúo! | Invitación personal</title>
+
+  <!-- Tipografías alegres y actuales; se incluyen alternativas si no hay conexión. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="school-mark" href="#inicio" aria-label="Ir al inicio">JAPC</a>
+      <span class="topbar__label">¡MI GRADUACIÓN 2026!</span>
+    </header>
+
+    <main>
+      <section class="hero section" id="inicio" aria-labelledby="hero-title">
+        <span class="confetti confetti--one" aria-hidden="true">✦</span>
+        <span class="confetti confetti--two" aria-hidden="true">✷</span>
+        <span class="confetti confetti--three" aria-hidden="true">●</span>
+        <span class="confetti confetti--four" aria-hidden="true">✦</span>
+
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__sparkle">✦</span> ¡Tengo una gran noticia que compartir!</p>
+          <p class="school-name" id="school-name">Técnico humanístico<br />José Antonio Paredes Candia</p>
+          <h1 id="hero-title">¡Me<br /><span>gradúo!</span></h1>
+          <p class="graduate-name" id="graduate-name">Mary Isabel Limachi Espinoza</p>
+          <p class="hero__intro">Después de mucho esfuerzo, aprendizajes y momentos inolvidables, ¡por fin llegó este gran día! Me encantaría que me acompañes a celebrarlo.</p>
+
+          <div class="hero__date" aria-label="19 de diciembre de 2026">
+            <span class="hero__date-day" id="date-day">19</span>
+            <span class="hero__date-detail"><strong id="date-month">DICIEMBRE</strong><small id="date-year">2026</small></span>
+            <span class="hero__date-tag">¡RESÉRVALO!</span>
+          </div>
+          <a class="button button--yellow" href="#detalles">¡Acompáñame! <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero__portrait-wrap">
+          <span class="portrait-splash portrait-splash--back" aria-hidden="true"></span>
+          <div class="portrait-frame">
+            <div class="portrait-frame__inner">
+              <img id="1.jpeg" src="1.jpeg" alt="Fotografía del estudiante que invita a su graduación" />
+              <div class="portrait-placeholder" id="photo-placeholder">
+                <!-- <span class="portrait-placeholder__icon" aria-hidden="true"></span>
+                <span>¡Aquí va tu foto!<br /><small>Reemplaza la imagen por la tuya</small></span> -->
+              </div>
+            </div>
+          </div>
+          <span class="portrait-sticker">¡LO LOGRÉ!</span>
+          <span class="portrait-star portrait-star--one" aria-hidden="true">✦</span>
+          <span class="portrait-star portrait-star--two" aria-hidden="true">✷</span>
+        </div>
+
+        <div class="hero__bottom-note"><span>✦</span> UN SUEÑO CUMPLIDO · UNA NUEVA AVENTURA <span>✦</span></div>
+      </section>
+
+      <section class="verse section" aria-labelledby="verse-title">
+        <div class="verse__confetti" aria-hidden="true">✦　✷　✧</div>
+        <div class="section-kicker">UN MENSAJE PARA SEGUIR ADELANTE</div>
+        <div class="verse__decoration" aria-hidden="true">“</div>
+        <h2 id="verse-title">“Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.”</h2>
+        <p class="verse__reference">JOSUÉ 1:9 · RVR1960</p>
+        <p class="verse__text">Hoy celebro una meta alcanzada y comienzo un nuevo camino con fe, valentía y muchas ganas de seguir soñando.</p>
+      </section>
+
+      <section class="invitation section" id="detalles" aria-labelledby="invitation-title">
+        <div class="section-kicker">¡QUIERO CELEBRAR CONTIGO!</div>
+        <h2 class="section-title" id="invitation-title">Familia y amigos,<br /><span>¡están invitados!</span></h2>
+        <p class="invitation__text">Este logro también tiene un poquito de ustedes. Gracias por acompañarme, apoyarme y darme fuerzas en cada paso. Por eso, quiero invitarte a compartir conmigo la alegría de mi graduación y una celebración llena de sonrisas, música y buenos momentos. ¡Tu presencia hará que este día sea todavía más especial!</p>
+
+        <div class="event-grid">
+          <article class="event-card event-card--ceremony">
+            <div class="event-card__icon" aria-hidden="true">🎓</div>
+            <p class="event-card__label">PRIMERO, EL GRAN MOMENTO</p>
+            <h3>Mi graduación</h3>
+            <p class="event-card__detail" id="graduation-place">Nombre del lugar de graduación</p>
+            <p class="event-card__time" id="graduation-time">Horario por confirmar</p>
+            <a class="text-link" id="graduation-map" href="#" target="_blank" rel="noopener noreferrer">Ver ubicación <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="event-card event-card--party">
+            <div class="event-card__icon" aria-hidden="true">🎉</div>
+            <p class="event-card__label">Y DESPUÉS… ¡A FESTEJAR!</p>
+            <h3>Mi celebración</h3>
+            <p class="event-card__detail" id="party-place">Nombre del lugar de la fiesta</p>
+            <p class="event-card__time" id="party-time">Horario por confirmar</p>
+            <a class="text-link" id="party-map" href="#" target="_blank" rel="noopener noreferrer">Ver ubicación <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="event-note">¡No faltes! Quiero compartir este recuerdo contigo. <span>♥</span></p>
+      </section>
+
+      <section class="gallery section" id="galeria" aria-labelledby="gallery-title">
+        <div class="gallery__intro">
+          <div class="section-kicker">PEQUEÑOS MOMENTOS, GRANDES RECUERDOS</div>
+          <h2 class="section-title" id="gallery-title">Un poquito de <span>mi historia</span></h2>
+          <p>Quiero compartir algunos momentos que hicieron especial este camino. ¡Y seguir creando muchos recuerdos contigo!</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--tall">
+            <div class="gallery-card__media gallery-card__media--coral">
+              <img src="2.jpeg" alt="Recuerdo especial del estudiante" data-gallery-photo />
+              <div class="gallery-placeholder"><span>01</span><strong>Un recuerdo especial</strong><small>Agrega galeria-1.jpg</small></div>
+            </div>
+            <figcaption>Momentos que guardo con cariño <span>♥</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-card__media gallery-card__media--yellow">
+              <img src="3.jpeg" alt="Amigos y compañeros compartiendo un momento" data-gallery-photo />
+              <div class="gallery-placeholder"><span>02</span><strong>Personas increíbles</strong><small>Agrega galeria-2.jpg</small></div>
+            </div>
+            <figcaption>Amistades que hicieron la diferencia <span>✦</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-card__media gallery-card__media--mint">
+              <img src="4.jpeg" alt="Un momento de aprendizaje durante esta etapa" data-gallery-photo />
+              <div class="gallery-placeholder"><span>03</span><strong>Aprendizajes y aventuras</strong><small>Agrega galeria-3.jpg</small></div>
+            </div>
+            <figcaption>Cada paso me trajo hasta aquí <span>✷</span></figcaption>
+          </figure>
+          <figure class="gallery-card gallery-card--tall">
+            <div class="gallery-card__media gallery-card__media--lilac">
+              <img src="5.jpeg" alt="Fotografía favorita del estudiante" data-gallery-photo />
+              <div class="gallery-placeholder"><span>04</span><strong>¡Y lo mejor está por venir!</strong><small>Agrega galeria-4.jpg</small></div>
+            </div>
+            <figcaption>Una etapa que siempre recordaré <span>♥</span></figcaption>
+          </figure>
+        </div>
+        <p class="gallery__note">Puedes reemplazar estas cuatro imágenes por tus propias fotos.</p>
+      </section>
+
+      <section class="countdown section" aria-labelledby="countdown-title">
+        <span class="countdown__spark countdown__spark--one" aria-hidden="true">✦</span>
+        <span class="countdown__spark countdown__spark--two" aria-hidden="true">✷</span>
+        <div class="section-kicker section-kicker--light">¡YA ESTOY CONTANDO LOS DÍAS!</div>
+        <h2 id="countdown-title">¿Listos para<br />celebrar?</h2>
+        <p class="countdown__date" id="countdown-date-label">19 de diciembre de 2026</p>
+        <div class="timer" role="timer" aria-live="off" aria-label="Tiempo que falta para mi graduación">
+          <div class="timer__unit"><span id="days">00</span><small>DÍAS</small></div>
+          <span class="timer__separator" aria-hidden="true">:</span>
+          <div class="timer__unit"><span id="hours">00</span><small>HORAS</small></div>
+          <span class="timer__separator" aria-hidden="true">:</span>
+          <div class="timer__unit"><span id="minutes">00</span><small>MINUTOS</small></div>
+        </div>
+        <p class="countdown__message" id="countdown-message">¡Qué emoción! Muy pronto compartiremos un día para recordar.</p>
+        <a class="button button--light" id="calendar-button" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M3.5 9h17M5 4.5h14A1.5 1.5 0 0 1 20.5 6v14A1.5 1.5 0 0 1 19 21.5H5A1.5 1.5 0 0 1 3.5 20V6A1.5 1.5 0 0 1 5 4.5Z" /></svg>
+          Guardar la fecha en Google Calendar
+        </a>
+      </section>
+
+      <section class="thanks section" aria-labelledby="thanks-title">
+        <div class="thanks__symbol" aria-hidden="true">💛</div>
+        <div class="section-kicker">ME HARÁ MUY FELIZ VERTE</div>
+        <h2 id="thanks-title">Los momentos especiales<br /><em>se disfrutan más juntos.</em></h2>
+        <p>Gracias por ser parte de mi historia y por estar presente en este camino. Cada palabra de ánimo y cada gesto de cariño han significado mucho para mí. Ahora quiero celebrar este paso contigo y guardar un recuerdo bonito de este día.</p>
+        <p class="thanks__signoff">¡Te espero con mucho cariño!<strong id="graduate-signature">Tu nombre aquí</strong></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__confetti" aria-hidden="true">✦　●　✷　●　✦</span>
+      <p>TÉCNICO HUMANÍSTICO<br /><strong>JOSÉ ANTONIO PAREDES CANDIA</strong></p>
+      <small>Un sueño cumplido, muchos por vivir.</small>
+      <span class="footer__year">2026</span>
+    </footer>
+  </div>
+
+  <script>
+    /*
+      PERSONALIZA AQUÍ LOS DATOS DE TU INVITACIÓN.
+      Cambia el nombre, la fotografía, los lugares, horarios y enlaces de Maps.
+      La fecha de graduación está configurada para el 19 de diciembre de 2026.
+    */
+    const invitation = {
+      graduateName: "Mary Isabel Limachi Espinoza",
+      date: "2026-12-19",
+      graduatePhoto: "1.jpeg", // Guarda tu fotografía junto a index.html con este nombre.
+
+      graduationPlace: "U.E José Antonio Paredes Candia",
+      graduationTime: "09:00 am",
+      graduationMapUrl: "https://maps.app.goo.gl/5wC8n9ej8kAmVi2Y6", // Pega aquí el enlace de Google Maps del acto.
+
+      partyPlace: "Mi domicilio",
+      partyTime: "14:00 pm",
+      partyMapUrl: "https://maps.app.goo.gl/8QqoHAYFeFfUgyA8A", // Pega aquí el enlace de Google Maps de la fiesta.
+
+      calendarTitle: "Mi graduación - Técnico humanístico José Antonio Paredes Candia",
+      calendarDetails: "Te invito a celebrar conmigo mi graduación. ¡Será un día muy especial!"
+    };
+
+    function formatDate(dateString) {
+      const [year, month, day] = dateString.split("-").map(Number);
+      return new Date(year, month - 1, day);
+    }
+
+    function setText(id, value) {
+      const element = document.getElementById(id);
+      if (element) element.textContent = value;
+    }
+
+    function setMapLink(id, url) {
+      const element = document.getElementById(id);
+      if (!element) return;
+      if (url && url.trim()) {
+        element.href = url.trim();
+        element.target = "_blank";
+        element.rel = "noopener noreferrer";
+      } else {
+        element.href = "#";
+        element.removeAttribute("target");
+      }
+    }
+
+    function updateInvitation() {
+      setText("graduate-name", invitation.graduateName);
+      setText("graduate-signature", invitation.graduateName);
+
+      const date = formatDate(invitation.date);
+      setText("date-day", String(date.getDate()).padStart(2, "0"));
+      setText("date-month", new Intl.DateTimeFormat("es-BO", { month: "long" }).format(date).toUpperCase());
+      setText("date-year", date.getFullYear());
+      setText("countdown-date-label", new Intl.DateTimeFormat("es-BO", {
+        day: "numeric", month: "long", year: "numeric"
+      }).format(date));
+
+      setText("graduation-place", invitation.graduationPlace);
+      setText("graduation-time", invitation.graduationTime);
+      setMapLink("graduation-map", invitation.graduationMapUrl);
+      setText("party-place", invitation.partyPlace);
+      setText("party-time", invitation.partyTime);
+      setMapLink("party-map", invitation.partyMapUrl);
+
+      const photo = document.getElementById("graduate-photo");
+      const placeholder = document.getElementById("photo-placeholder");
+      if (photo && placeholder) {
+        photo.addEventListener("load", () => { placeholder.hidden = true; });
+        photo.addEventListener("error", () => { placeholder.hidden = false; });
+        photo.src = invitation.graduatePhoto;
+      }
+
+      // Las fotos de la galería se muestran cuando el archivo correspondiente existe.
+      document.querySelectorAll("[data-gallery-photo]").forEach((galleryPhoto) => {
+        const cardMedia = galleryPhoto.closest(".gallery-card__media");
+        const showPhoto = () => cardMedia?.classList.add("is-loaded");
+        const showPlaceholder = () => cardMedia?.classList.remove("is-loaded");
+        galleryPhoto.addEventListener("load", showPhoto);
+        galleryPhoto.addEventListener("error", showPlaceholder);
+        if (galleryPhoto.complete && galleryPhoto.naturalWidth > 0) showPhoto();
+      });
+
+      updateCalendarLink(date);
+    }
+
+    function updateCountdown() {
+      const date = formatDate(invitation.date);
+      // Cuenta regresiva hasta el inicio del día de la graduación, según la hora del dispositivo.
+      const target = new Date(date.getFullYear(), date.getMonth(), date.getDate(), 0, 0, 0);
+      const difference = target.getTime() - Date.now();
+
+      if (difference <= 0) {
+        setText("days", "00");
+        setText("hours", "00");
+        setText("minutes", "00");
+        setText("countdown-message", "¡Llegó el gran día! ¡Qué alegría poder celebrarlo contigo!");
+        return;
+      }
+
+      const totalMinutes = Math.floor(difference / 60000);
+      const days = Math.floor(totalMinutes / 1440);
+      const hours = Math.floor((totalMinutes % 1440) / 60);
+      const minutes = totalMinutes % 60;
+
+      setText("days", String(days).padStart(2, "0"));
+      setText("hours", String(hours).padStart(2, "0"));
+      setText("minutes", String(minutes).padStart(2, "0"));
+    }
+
+    function updateCalendarLink(date) {
+      const nextDay = new Date(date);
+      nextDay.setDate(nextDay.getDate() + 1);
+      const toCalendarDate = value => [
+        value.getFullYear(),
+        String(value.getMonth() + 1).padStart(2, "0"),
+        String(value.getDate()).padStart(2, "0")
+      ].join("");
+
+      const params = new URLSearchParams({
+        action: "TEMPLATE",
+        text: invitation.calendarTitle,
+        dates: `${toCalendarDate(date)}/${toCalendarDate(nextDay)}`,
+        details: invitation.calendarDetails,
+        location: invitation.graduationPlace
+      });
+
+      const button = document.getElementById("calendar-button");
+      if (button) button.href = `https://calendar.google.com/calendar/render?${params.toString()}`;
+    }
+
+    updateInvitation();
+    updateCountdown();
+    window.setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
